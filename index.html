@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image to PDF Converter</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image to PDF Converter</h1>
+    <div class="upload-section">
+      <input type="file" id="imageInput" accept="image/*" multiple>
+      <label for="imageInput" class="upload-btn">
+        <i class="fas fa-upload"></i> Choose Images
+      </label>
+    </div>
+    <div class="options">
+      <label>
+        <input type="checkbox" id="pageSpread"> 2-Up Page Spread
+      </label>
+      <label>
+        Border Size: <input type="number" id="borderSize" min="0" max="50" value="10"> px
+      </label>
+    </div>
+    <button id="convertBtn">Convert to PDF</button>
+    <div id="preview"></div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
